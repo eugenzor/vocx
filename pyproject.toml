@@ -1,0 +1,44 @@
+[project]
+name = "vocx"
+version = "0.1.0"
+description = "Transcribe Esperanto text into phonetic Polish for use in professional TTS engines."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "eugenzor", email = "3356454+eugenzor@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = []
+keywords = ["esperanto", "polish", "tts", "transcription", "phonetic", "text-to-speech"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Homepage = "https://github.com/eugenzor/vocx"
+Repository = "https://github.com/eugenzor/vocx"
+
+[project.scripts]
+vocx = "vocx:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.15.16",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
